@@ -17,35 +17,35 @@
 
 ---
 
-## 🧑‍💻 About Me
+## About
 
 <img align="right" width="300" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/langs.svg" alt="Languages" />
 
-- 🎓 國立臺灣海洋大學 **資訊工程學系三年級** · IDA Lab 專題生
-- 🔧 擅長把人工流程做成**可靠的資料管線**：可重跑、可續跑、失敗隔離、有人工覆核
-- 🤖 用 LLM 解決真實問題，但關鍵判斷交給**確定性規則**：新聞監看填表準確率 **97.3%**
-- 📊 做事講求驗證：量化研究跑了 **1,296 次 walk-forward 回測**，並用置換檢定與 PBO 檢查過度擬合
-- 🌱 目前投入：**資料工程 · AI 自動化 · WiFi 感測跌倒偵測 · AIS 幽靈船偵測**
-- 💬 歡迎找我聊資料管線、AI 應用與專題合作
+- 國立臺灣海洋大學 **資訊工程學系三年級** · IDA Lab 專題生
+- 擅長把人工流程做成**可靠的資料管線**：可重跑、可續跑、失敗隔離、有人工覆核
+- 用 LLM 解決真實問題，但關鍵判斷交給**確定性規則**：新聞監看填表準確率 **97.3%**
+- 做事講求驗證：量化研究跑了 **1,296 次 walk-forward 回測**，並用置換檢定與 PBO 檢查過度擬合
+- 目前投入：**資料工程 · AI 自動化 · WiFi 感測跌倒偵測 · AIS 幽靈船偵測**
+- 歡迎找我聊資料管線、AI 應用與專題合作
 
 <br clear="right" />
 
-## 🏆 Highlights
+## Highlights
 
 <table>
   <tr>
-    <td width="33%" valign="top">🥇 <b>總統盃黑客松 2025</b><br/><sub>國際組決賽 · EBUS 電動巴士 AI 排班</sub></td>
-    <td width="33%" valign="top">🎯 <b>AI 企業創新實戰營 2026</b><br/><sub>三立命題 · 個人參賽 · 初選 <b>93/100</b> 入圍複選</sub></td>
-    <td width="33%" valign="top">🏅 <b>高中科展 資訊類特優</b><br/><sub>遷移學習辨識 32 種蝶蛾 · ML5.js 即時網頁</sub></td>
+    <td width="33%" valign="top"><b>總統盃黑客松 2025</b><br/><sub>國際組決賽 · EBUS 電動巴士 AI 排班</sub></td>
+    <td width="33%" valign="top"><b>AI 企業創新實戰營 2026</b><br/><sub>三立命題 · 個人參賽 · 初選 <b>93/100</b> 入圍複選</sub></td>
+    <td width="33%" valign="top"><b>高中科展 資訊類特優</b><br/><sub>遷移學習辨識 32 種蝶蛾 · ML5.js 即時網頁</sub></td>
   </tr>
   <tr>
-    <td width="33%" valign="top">🌊 <b>海委會大專生研究計畫</b><br/><sub>AIS 幽靈船偵測 · 獨立撰寫 20 頁計畫書</sub></td>
-    <td width="33%" valign="top">📡 <b>全國 AI 專題創意競賽 2026</b><br/><sub>RuView：ESP32 WiFi 偵測長者跌倒 · 主要成員</sub></td>
-    <td width="33%" valign="top">⚖️ <b>NextWave AI 法創黑客松 2026</b><br/><sub>學生代表 · 帶領 5 人完成 3 份 15 頁提案</sub></td>
+    <td width="33%" valign="top"><b>海委會大專生研究計畫</b><br/><sub>AIS 幽靈船偵測 · 獨立撰寫 20 頁計畫書</sub></td>
+    <td width="33%" valign="top"><b>全國 AI 專題創意競賽 2026</b><br/><sub>RuView：ESP32 WiFi 偵測長者跌倒 · 主要成員</sub></td>
+    <td width="33%" valign="top"><b>NextWave AI 法創黑客松 2026</b><br/><sub>學生代表 · 帶領 5 人完成 3 份 15 頁提案</sub></td>
   </tr>
 </table>
 
-## 🚀 Featured Projects
+## Featured Projects
 
 <p align="center">
   <a href="https://github.com/MickXie/news-monitor-autofill"><img width="49%" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/repo-news-monitor-autofill.svg" alt="news-monitor-autofill" /></a>
@@ -57,7 +57,7 @@
 </p>
 
 <details>
-<summary><b>🔒 更多作品（未公開原始碼）</b></summary>
+<summary><b>更多作品（未公開原始碼）</b></summary>
 <br/>
 
 | 作品 | 在做什麼 | 技術 |
@@ -70,10 +70,10 @@
 </details>
 
 <p align="center">
-  📚 課程作業與自學練習都在 <a href="https://github.com/MickXie/MyProgram"><b>MyProgram</b></a>：資料結構、演算法、AI、作業系統、計算機網路、Java、C++ Primer……
+  與自學練習都在 <a href="https://github.com/MickXie/MyProgram"><b>MyProgram</b></a>：資料結構、演算法、AI、作業系統、計算機網路、Java、C++ Primer……
 </p>
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,ts,js,cpp,c,java,cs,matlab&theme=dark" alt="Languages" /><br/>
@@ -81,7 +81,7 @@
   <img src="https://skillicons.dev/icons?i=tensorflow,sklearn,cloudflare,githubactions,notion,linux,git,unity,arduino&theme=dark" alt="ML and tools" />
 </p>
 
-## 📊 GitHub Stats
+## Stats
 
 <p align="center">
   <img height="175" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/stats.svg" alt="GitHub stats" />
@@ -92,14 +92,10 @@
   <img width="98%" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/activity.svg" alt="Contribution graph" />
 </p>
 
-## ⚡ Recent Activity
+## Recent Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. 📦 推送到 [MickXie/ScootGuard](https://github.com/MickXie/ScootGuard)
-2. 📦 推送到 [MickXie/news-monitor-autofill](https://github.com/MickXie/news-monitor-autofill)
 <!--RECENT_ACTIVITY:end-->
-
-## 🐍 Contribution Snake
 
 <p align="center">
   <picture>

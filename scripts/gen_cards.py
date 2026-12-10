@@ -155,17 +155,17 @@ def main():
     # ---- 統計卡 ----
     stars = sum(r["stargazerCount"] for r in repos)
     rows = [
-        ("📦", "Public Repos", data["repositories"]["totalCount"]),
-        ("🔀", "Pull Requests (past year)", cc["totalPullRequestContributions"]),
-        ("🔥", "Commits (past year)", cc["totalCommitContributions"]),
-        ("🧩", "Languages Used", len(langs_all)),
-        ("🤝", "Contributed to (past year)", data["repositoriesContributedTo"]["totalCount"]),
+        ("Public Repos", data["repositories"]["totalCount"]),
+        ("Pull Requests (past year)", cc["totalPullRequestContributions"]),
+        ("Commits (past year)", cc["totalCommitContributions"]),
+        ("Languages Used", len(langs_all)),
+        ("Contributed to (past year)", data["repositoriesContributedTo"]["totalCount"]),
     ]
     inner = ""
-    for i, (icon, label, val) in enumerate(rows):
+    for i, (label, val) in enumerate(rows):
         y = 70 + i * 26
         inner += (f'<g class="fade" style="animation-delay:{150 + i*120}ms">'
-                  f'<text x="25" y="{y}" class="label">{icon}  {esc(label)}</text>'
+                  f'<text x="25" y="{y}" class="label">{esc(label)}</text>'
                   f'<text x="330" y="{y}" class="value" text-anchor="end">{esc(str(val))}</text></g>')
     # 右側圓環：過去一年貢獻
     total = cc["contributionCalendar"]["totalContributions"]
@@ -190,7 +190,7 @@ def main():
              f'<line x1="280" y1="35" x2="280" y2="170" stroke="{BORDER}"/>'
              f'<circle cx="210" cy="88" r="40" fill="none" stroke="{ICON}" stroke-width="5" '
              f'stroke-dasharray="252" stroke-dashoffset="252"><animate attributeName="stroke-dashoffset" to="0" dur="1s" fill="freeze"/></circle>'
-             f'<text x="210" y="44" text-anchor="middle" style="font-size:18px">🔥</text>')
+             '')
     for i, (x, big, label, sub, color) in enumerate(cols):
         y = 98 if i == 1 else 95
         inner += (f'<g class="fade" style="animation-delay:{200 + i*150}ms">'
@@ -251,7 +251,7 @@ def main():
         lines = wrap(r["description"] or "", 52)[:3]
         desc = "".join(f'<tspan x="25" dy="{0 if i == 0 else 19}">{esc(t)}</tspan>' for i, t in enumerate(lines))
         lang = r["primaryLanguage"] or {"name": "", "color": MUTED}
-        inner = (f'<text x="25" y="35" class="title" style="font-size:16px">📁 {esc(DISPLAY.get(name, name))}</text>'
+        inner = (f'<text x="25" y="35" class="title" style="font-size:16px">{esc(DISPLAY.get(name, name))}</text>'
                  f'<text x="25" y="65" class="label" style="font-size:13px">{desc}</text>'
                  f'<circle cx="30" cy="132" r="6" fill="{lang["color"] or MUTED}"/>'
                  f'<text x="42" y="137" class="muted" style="font-size:13px;fill:{TEXT}">{esc(lang["name"])}</text>'

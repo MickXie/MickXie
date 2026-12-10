@@ -36,21 +36,18 @@ jobs:
           gh api "users/$USER/events/public?per_page=100" --jq '
             [ .[]
               | select(.repo.name != "\(env.USER)/\(env.USER)")
-              | if .type == "PushEvent" then
-                  "📦 推送到 [\(.repo.name)](https://github.com/\(.repo.name))"
-                elif .type == "CreateEvent" and .payload.ref_type == "repository" then
-                  "✨ 建立了 [\(.repo.name)](https://github.com/\(.repo.name))"
-                elif .type == "PullRequestEvent" then
-                  "🔀 \(.payload.action) PR [\(.repo.name)#\(.payload.number)](https://github.com/\(.repo.name)/pull/\(.payload.number))"
-                elif .type == "IssuesEvent" then
-                  "📝 \(.payload.action) issue [\(.repo.name)#\(.payload.issue.number)](https://github.com/\(.repo.name)/issues/\(.payload.issue.number))"
-                elif .type == "ReleaseEvent" then
-                  "🏷️ 發布 [\(.repo.name) \(.payload.release.tag_name)](\(.payload.release.html_url))"
-                elif .type == "WatchEvent" then
-                  "⭐ 收藏了 [\(.repo.name)](https://github.com/\(.repo.name))"
-                else empty end ]
-            | reduce .[] as $x ([]; if index([$x]) then . else . + [$x] end)  # 去重複、保留順序
-            | .[:6] | to_entries | map("\(.key + 1). \(.value)") | .[]' > activity.md || true
+              | (.repo.name) as $r
+              | (if .type == "PushEvent" then "推送到 [\($r)](https://github.com/\($r))"
+                 elif .type == "CreateEvent" and .payload.ref_type == "repository" then "建立了 [\($r)](https://github.com/\($r))"
+                 elif .type == "PullRequestEvent" then "\(.payload.action) PR [\($r)#\(.payload.number)](https://github.com/\($r)/pull/\(.payload.number))"
+                 elif .type == "IssuesEvent" then "\(.payload.action) issue [\($r)#\(.payload.issue.number)](https://github.com/\($r)/issues/\(.payload.issue.number))"
+                 elif .type == "ReleaseEvent" then "發布 [\($r) \(.payload.release.tag_name)](\(.payload.release.html_url))"
+                 elif .type == "WatchEvent" then "收藏了 [\($r)](https://github.com/\($r))"
+                 else empty end) as $t
+              | {d: .created_at, t: $t} ]
+            | group_by(.t) | map(max_by(.d))        # 同一件事只留最新一次
+            | sort_by(.d) | reverse | .[:6]
+            | .[] | "- `\(.d[:10])` \(.t)"' > activity.md || true
           [ -s activity.md ] || echo "_最近沒有公開活動_" > activity.md
 
       - name: Replace section in README
