@@ -95,6 +95,8 @@
 ## Recent Activity
 
 <!--RECENT_ACTIVITY:start-->
+- `2026-12-01` 推送到 [MickXie/ScootGuard](https://github.com/MickXie/ScootGuard)
+- `2026-11-22` 推送到 [MickXie/news-monitor-autofill](https://github.com/MickXie/news-monitor-autofill)
 <!--RECENT_ACTIVITY:end-->
 
 <p align="center">
