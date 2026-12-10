@@ -1,18 +1,19 @@
 <!-- Header -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:6e40c9,100:70a5fd&height=220&section=header&text=Mick%20Xie&fontSize=72&fontColor=ffffff&fontAlignY=36&desc=NTOU%20CSIE%20%C2%B7%20AI%20%C3%97%20IoT%20%C3%97%20Automation&descSize=20&descAlignY=58&animation=fadeIn" alt="Mick Xie" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0%3A1a1b27%2C50%3A6e40c9%2C100%3A70a5fd&height=220&section=header&text=You-Jun%20%28Mick%29%20Xie&fontSize=60&fontColor=ffffff&fontAlignY=36&desc=Data%20Engineering%20%C3%97%20AI%20Automation%20%C2%B7%20NTOU%20CSIE&descSize=20&descAlignY=58&animation=fadeIn" alt="Mick Xie" />
 </p>
 
 <p align="center">
   <a href="https://github.com/MickXie">
-    <img src="https://readme-typing-svg.demolab.com/?font=Noto+Sans+TC&weight=600&size=24&duration=3200&pause=900&color=70A5FD&center=true&vCenter=true&width=620&lines=%E5%97%A8%EF%BC%8C%E6%88%91%E6%98%AF%E8%AC%9D%E4%BE%91%E5%9D%87+%F0%9F%91%8B;%E6%8A%8A%E9%87%8D%E8%A4%87%E7%9A%84%E4%BA%8B%E8%AE%8A%E6%88%90%E8%87%AA%E5%8B%95%E5%8C%96%E5%B7%A5%E5%85%B7;AI+Agent+%C3%97+IoT+%C3%97+%E6%9C%AC%E6%A9%9F+LLM;%E6%AD%A3%E5%9C%A8%E6%89%BE%E5%AF%A6%E7%BF%92%E6%A9%9F%E6%9C%83+%F0%9F%9A%80" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com/?font=Noto%20Sans%20TC&weight=600&size=24&duration=3200&pause=900&color=70A5FD&center=true&vCenter=true&width=640&lines=%E5%97%A8%EF%BC%8C%E6%88%91%E6%98%AF%E8%AC%9D%E4%BE%91%E5%9D%87%20%F0%9F%91%8B;%E6%8A%8A%E4%BA%BA%E5%B7%A5%E6%B5%81%E7%A8%8B%E8%AE%8A%E6%88%90%E5%8F%AF%E9%9D%A0%E7%9A%84%E8%B3%87%E6%96%99%E7%AE%A1%E7%B7%9A;%E7%B8%BD%E7%B5%B1%E7%9B%83%E9%BB%91%E5%AE%A2%E6%9D%BE%202025%20%E5%9C%8B%E9%9A%9B%E7%B5%84%E6%B1%BA%E8%B3%BD;AI%20%C3%97%20%E8%B3%87%E6%96%99%E5%B7%A5%E7%A8%8B%20%C3%97%20%E8%87%AA%E5%8B%95%E5%8C%96" alt="Typing intro" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/NTOU-CSIE-70a5fd?style=for-the-badge&labelColor=1a1b27" alt="NTOU CSIE" />
-  <img src="https://img.shields.io/badge/Keelung-Taiwan-bf91f3?style=for-the-badge&labelColor=1a1b27" alt="Keelung, Taiwan" />
-  <img src="https://komarev.com/ghpvc/?username=MickXie&label=Profile%20Views&color=38bdae&style=for-the-badge&labelColor=1a1b27" alt="Profile views" />
+  <img src="https://img.shields.io/badge/NTOU-CSIE%20%E2%80%A2%20Year%203-70a5fd?style=for-the-badge&labelColor=1a1b27" alt="NTOU CSIE Year 3" />
+  <img src="https://img.shields.io/badge/IDA%20Lab-Undergrad%20Researcher-bf91f3?style=for-the-badge&labelColor=1a1b27" alt="IDA Lab" />
+  <img src="https://img.shields.io/badge/Taipei-Taiwan-38bdae?style=for-the-badge&labelColor=1a1b27" alt="Taipei, Taiwan" />
+  <img src="https://komarev.com/ghpvc/?username=MickXie&label=Profile%20Views&color=e0af68&style=for-the-badge&labelColor=1a1b27" alt="Profile views" />
 </p>
 
 ---
@@ -21,14 +22,29 @@
 
 <img align="right" width="300" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/langs.svg" alt="Languages" />
 
-- 🎓 國立臺灣海洋大學 **資訊工程學系**
-- 🤖 喜歡把每天重複做的事變成自動化工具：新聞監看填表、課業同步、記帳機器人
-- 📡 物聯網專題：ESP32-S3 + oneM2M + LLM 的機車防盜系統
-- 🧠 最近在研究 **AI Agent 工作流程、本機 LLM、零知識證明**
-- 🌐 全端網頁、Android、Windows 桌面應用都做過
-- 💬 歡迎找我聊：自動化、AI 應用、校園專題合作
+- 🎓 國立臺灣海洋大學 **資訊工程學系三年級** · IDA Lab 專題生
+- 🔧 擅長把人工流程做成**可靠的資料管線**：可重跑、可續跑、失敗隔離、有人工覆核
+- 🤖 用 LLM 解決真實問題，但關鍵判斷交給**確定性規則**：新聞監看填表準確率 **97.3%**
+- 📊 做事講求驗證：量化研究跑了 **1,296 次 walk-forward 回測**，並用置換檢定與 PBO 檢查過度擬合
+- 🌱 目前投入：**資料工程 · AI 自動化 · WiFi 感測跌倒偵測 · AIS 幽靈船偵測**
+- 💬 歡迎找我聊資料管線、AI 應用與專題合作
 
 <br clear="right" />
+
+## 🏆 Highlights
+
+<table>
+  <tr>
+    <td width="33%" valign="top">🥇 <b>總統盃黑客松 2025</b><br/><sub>國際組決賽 · EBUS 電動巴士 AI 排班</sub></td>
+    <td width="33%" valign="top">🎯 <b>AI 企業創新實戰營 2026</b><br/><sub>三立命題 · 個人參賽 · 初選 <b>93/100</b> 入圍複選</sub></td>
+    <td width="33%" valign="top">🏅 <b>高中科展 資訊類特優</b><br/><sub>遷移學習辨識 32 種蝶蛾 · ML5.js 即時網頁</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">🌊 <b>海委會大專生研究計畫</b><br/><sub>AIS 幽靈船偵測 · 獨立撰寫 20 頁計畫書</sub></td>
+    <td width="33%" valign="top">📡 <b>全國 AI 專題創意競賽 2026</b><br/><sub>RuView：ESP32 WiFi 偵測長者跌倒 · 主要成員</sub></td>
+    <td width="33%" valign="top">⚖️ <b>NextWave AI 法創黑客松 2026</b><br/><sub>學生代表 · 帶領 5 人完成 3 份 15 頁提案</sub></td>
+  </tr>
+</table>
 
 ## 🚀 Featured Projects
 
@@ -36,10 +52,23 @@
   <a href="https://github.com/MickXie/news-monitor-autofill"><img width="49%" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/repo-news-monitor-autofill.svg" alt="news-monitor-autofill" /></a>
   <a href="https://github.com/MickXie/ScootGuard"><img width="49%" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/repo-ScootGuard.svg" alt="ScootGuard" /></a>
   <a href="https://github.com/MickXie/2025_WebProgram_Final_Project"><img width="49%" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/repo-2025_WebProgram_Final_Project.svg" alt="Brain Barter" /></a>
-  <a href="https://github.com/MickXie/Java_FinalProject"><img width="49%" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/repo-Java_FinalProject.svg" alt="NFC Transfer" /></a>
+  <a href="https://github.com/MickXie/Java_FinalProject"><img width="49%" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/repo-Java_FinalProject.svg" alt="KissLink" /></a>
   <a href="https://github.com/MickXie/RedditAnalyticsApp"><img width="49%" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/repo-RedditAnalyticsApp.svg" alt="Reddit Trending Explorer" /></a>
   <a href="https://github.com/MickXie/OpenClawLearning"><img width="49%" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/repo-OpenClawLearning.svg" alt="OpenClawLearning" /></a>
 </p>
+
+<details>
+<summary><b>🔒 更多作品（未公開原始碼）</b></summary>
+<br/>
+
+| 作品 | 在做什麼 | 技術 |
+|---|---|---|
+| **EBUS 電動巴士 AI 排班** | 為客運業者打造的 AI 排班系統，清洗 6 個月班次資料、資料層遷移至多租戶 PostgreSQL；總統盃黑客松國際組決賽 | Next.js · Supabase · Vercel |
+| **個人資料自動化平台** | 以 Notion 為中樞，每天把 8 類校務資料同步進 7 個資料庫，LLM 晨報核對事實後推播到 LINE | GitHub Actions · Cloudflare Workers · LINE API |
+| **網格交易與量化研究系統** | 約 1 萬行的現貨網格交易系統，11 層風控、訂單對帳；17 折 walk-forward、1,296 次回測 | TypeScript · OKX API |
+| **Unity 遊戲系統實作** | 11 個 Unity 6 系統：平台物理、Animator 狀態機、巡邏→追擊→攻擊敵人 AI、50 隻 Boids 群聚、3D FPS | C# · Unity |
+
+</details>
 
 <p align="center">
   📚 課程作業與自學練習都在 <a href="https://github.com/MickXie/MyProgram"><b>MyProgram</b></a>：資料結構、演算法、AI、作業系統、計算機網路、Java、C++ Primer……
@@ -48,9 +77,9 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,java,cpp,c,cs,html,css&theme=dark" alt="Languages" /><br/>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,androidstudio,unity,arduino&theme=dark" alt="Frameworks" /><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,linux,vscode,matlab&theme=dark" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,cpp,c,java,cs,matlab&theme=dark" alt="Languages" /><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,react,nextjs,postgres,sqlite,supabase,mongodb&theme=dark" alt="Web and data" /><br/>
+  <img src="https://skillicons.dev/icons?i=tensorflow,sklearn,cloudflare,githubactions,notion,linux,git,unity,arduino&theme=dark" alt="ML and tools" />
 </p>
 
 ## 📊 GitHub Stats
@@ -67,8 +96,6 @@
 ## ⚡ Recent Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. 📦 推送到 [MickXie/ScootGuard](https://github.com/MickXie/ScootGuard)
-2. 📦 推送到 [MickXie/news-monitor-autofill](https://github.com/MickXie/news-monitor-autofill)
 <!--RECENT_ACTIVITY:end-->
 
 ## 🐍 Contribution Snake

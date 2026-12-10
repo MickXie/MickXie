@@ -16,7 +16,7 @@ TOKEN = os.environ["GH_TOKEN"]
 OUT = pathlib.Path(__file__).resolve().parent.parent / "assets"
 FEATURED = ["news-monitor-autofill", "ScootGuard", "2025_WebProgram_Final_Project",
             "Java_FinalProject", "RedditAnalyticsApp", "OpenClawLearning"]
-DISPLAY = {"2025_WebProgram_Final_Project": "Brain Barter", "Java_FinalProject": "NFC Transfer",
+DISPLAY = {"2025_WebProgram_Final_Project": "Brain Barter", "Java_FinalProject": "KissLink · NFC Transfer",
            "RedditAnalyticsApp": "Reddit Trending Explorer"}
 SKIP_LANGS = {"Makefile", "CMake", "Batchfile", "Dockerfile", "Shell", "PowerShell", "ShaderLab", "HLSL"}
 
