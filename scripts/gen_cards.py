@@ -4,6 +4,7 @@
 需要環境變數 GH_TOKEN（Actions 裡用內建的 GITHUB_TOKEN 即可）與 GH_USER。
 只用 Python 標準函式庫，不依賴任何外部服務，所以不會因為別人的伺服器掛掉而破圖。
 """
+import re
 import datetime as dt
 import html
 import json
@@ -14,10 +15,21 @@ import urllib.request
 USER = os.environ.get("GH_USER", "MickXie")
 TOKEN = os.environ["GH_TOKEN"]
 OUT = pathlib.Path(__file__).resolve().parent.parent / "assets"
-FEATURED = ["news-monitor-autofill", "ScootGuard", "2025_WebProgram_Final_Project",
-            "Java_FinalProject", "RedditAnalyticsApp", "OpenClawLearning"]
+# 精選作品：自己的 repo 寫名稱；隊友帳號下、我共同主導的作品寫 owner/name
+FEATURED = ["tomato0123/fairdrop", "credpass", "news-monitor-autofill", "OscarAFK-code/wifi-csi-guardian",
+            "ScootGuard", "2025_WebProgram_Final_Project", "Java_FinalProject", "RedditAnalyticsApp"]
 DISPLAY = {"2025_WebProgram_Final_Project": "Brain Barter", "Java_FinalProject": "KissLink · NFC Transfer",
-           "RedditAnalyticsApp": "Reddit Trending Explorer"}
+           "RedditAnalyticsApp": "Reddit Trending Explorer", "tomato0123/fairdrop": "FairDrop",
+           "credpass": "CredPass", "OscarAFK-code/wifi-csi-guardian": "RuView · WiFi 跌倒偵測"}
+# 隊友的 repo 沒寫說明或標籤，這裡補上（只在對方欄位空白時使用）
+FALLBACK = {
+    "tomato0123/fairdrop": {
+        "description": "公平售票與可驗證抽籤：ME ID 一人一籤、押金防放鳥，120 人搶 10 張票 0 超賣（BEACON 黑客松參賽作品）",
+        "topics": ["hackathon", "web3", "ticketing"]},
+    "OscarAFK-code/wifi-csi-guardian": {
+        "description": "無鏡頭的浴室守護者：ESP32-S3 擷取 WiFi CSI，1D-CNN 偵測長者跌倒（全國 AI 專題創意競賽）",
+        "topics": ["esp32", "wifi-csi", "deep-learning"]},
+}
 SKIP_LANGS = {"Makefile", "CMake", "Batchfile", "Dockerfile", "Shell", "PowerShell", "ShaderLab", "HLSL"}
 
 # tokyonight
@@ -62,24 +74,28 @@ def card(w: int, h: int, inner: str, title: str | None = None) -> str:
 
 
 def wrap(text: str, width: int) -> list[str]:
-    """粗略換行：中文字算 2 格、英數算 1 格。"""
+    """粗略換行：中文字算 2 格、英數算 1 格。英數字串（如 120、ESP32-S3）不拆開，
+    結尾標點（、，）等）不放行首。"""
+    tokens = re.findall(r"[A-Za-z0-9][A-Za-z0-9.\-+/%]*|.", text)
     lines, cur, n = [], "", 0
-    for ch in text:
-        cw = 2 if ord(ch) > 0x2E80 else 1
-        if n + cw > width:
-            lines.append(cur)
+    for tok in tokens:
+        tw = sum(2 if ord(c) > 0x2E80 else 1 for c in tok)
+        if n + tw > width and cur and tok not in "、，。；：）」』！？,.;:)":
+            lines.append(cur.rstrip())
             cur, n = "", 0
-        cur += ch
-        n += cw
+            if tok == " ":
+                continue
+        cur += tok
+        n += tw
     if cur:
-        lines.append(cur)
+        lines.append(cur.rstrip())
     return lines
 
 
-def tags(repo: dict, x0: float) -> str:
+def tags(topics: list, x0: float) -> str:
     """專案卡底部的標籤膠囊（最多 3 個，放不下就停）。"""
     out, x = "", x0
-    for t in [n["topic"]["name"] for n in repo["repositoryTopics"]["nodes"]][:3]:
+    for t in topics[:3]:
         w = 7.2 * len(t) + 16
         if x + w > 380:
             break
@@ -243,19 +259,28 @@ def main():
     (OUT / "activity.svg").write_text(card(W, H, inner, f"{USER}'s Contribution Graph · last 31 days"), encoding="utf-8")
 
     # ---- 精選專案卡 ----
-    by = {r["name"]: r for r in repos}
-    for name in FEATURED:
-        r = by.get(name)
+    for key in FEATURED:
+        owner, name = key.split("/") if "/" in key else (USER, key)
+        r = gql("""query($o:String!,$n:String!){repository(owner:$o,name:$n){
+                     description primaryLanguage{name color}
+                     repositoryTopics(first:5){nodes{topic{name}}}}}""", o=owner, n=name)["repository"]
         if not r:
             continue
-        lines = wrap(r["description"] or "", 52)[:3]
+        fb = FALLBACK.get(key, {})
+        description = r["description"] or fb.get("description", "")
+        topics = [n["topic"]["name"] for n in r["repositoryTopics"]["nodes"]] or fb.get("topics", [])
+        title = DISPLAY.get(key, name)
+        head, sep, rest = description.partition("：")
+        if sep and head.split()[0] in title:      # 「CredPass 信用護照：…」開頭跟標題重複就拿掉
+            description = rest
+        lines = wrap(description, 52)[:3]
         desc = "".join(f'<tspan x="25" dy="{0 if i == 0 else 19}">{esc(t)}</tspan>' for i, t in enumerate(lines))
         lang = r["primaryLanguage"] or {"name": "", "color": MUTED}
-        inner = (f'<text x="25" y="35" class="title" style="font-size:16px">{esc(DISPLAY.get(name, name))}</text>'
+        inner = (f'<text x="25" y="35" class="title" style="font-size:16px">{esc(title)}</text>'
                  f'<text x="25" y="65" class="label" style="font-size:13px">{desc}</text>'
                  f'<circle cx="30" cy="132" r="6" fill="{lang["color"] or MUTED}"/>'
                  f'<text x="42" y="137" class="muted" style="font-size:13px;fill:{TEXT}">{esc(lang["name"])}</text>'
-                 + tags(r, 42 + 9 * len(lang["name"]) + 18))
+                 + tags(topics, 42 + 9 * len(lang["name"]) + 18))
         (OUT / f"repo-{name}.svg").write_text(card(400, 155, inner), encoding="utf-8")
 
     print(f"cards written to {OUT}: stars={stars} contributions={total} streak={cur}/{longest} langs={[n for n, _ in top]}")

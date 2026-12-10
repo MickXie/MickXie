@@ -34,26 +34,53 @@
 
 <table>
   <tr>
-    <td width="33%" valign="top"><b>總統盃黑客松 2025</b><br/><sub>國際組決賽 · EBUS 電動巴士 AI 排班</sub></td>
-    <td width="33%" valign="top"><b>AI 企業創新實戰營 2026</b><br/><sub>三立命題 · 個人參賽 · 初選 <b>93/100</b> 入圍複選</sub></td>
-    <td width="33%" valign="top"><b>高中科展 資訊類特優</b><br/><sub>遷移學習辨識 32 種蝶蛾 · ML5.js 即時網頁</sub></td>
+    <td nowrap><sub>2026.12</sub></td>
+    <td nowrap><b>Meta Earth Hackathon · BEACON</b></td>
+    <td>隊長 · <b>FairDrop</b> 公平售票與可驗證抽籤（79 項自動化測試 0 失敗）；另作 <b>CredPass</b> ZK 信用護照</td>
   </tr>
   <tr>
-    <td width="33%" valign="top"><b>海委會大專生研究計畫</b><br/><sub>AIS 幽靈船偵測 · 獨立撰寫 20 頁計畫書</sub></td>
-    <td width="33%" valign="top"><b>全國 AI 專題創意競賽 2026</b><br/><sub>RuView：ESP32 WiFi 偵測長者跌倒 · 主要成員</sub></td>
-    <td width="33%" valign="top"><b>NextWave AI 法創黑客松 2026</b><br/><sub>學生代表 · 帶領 5 人完成 3 份 15 頁提案</sub></td>
+    <td nowrap><sub>2026.12</sub></td>
+    <td nowrap><b>全國 AI 專題創意競賽 · 資電領域組</b></td>
+    <td>主要開發者 · <b>RuView</b> 無鏡頭浴室跌倒偵測，撰寫作品說明書</td>
+  </tr>
+  <tr>
+    <td nowrap><sub>2026.11</sub></td>
+    <td nowrap><b>AI 企業創新實戰營（三立命題）</b></td>
+    <td>個人參賽 · 初選 <b>93/100</b> 入圍複選</td>
+  </tr>
+  <tr>
+    <td nowrap><sub>2026.11</sub></td>
+    <td nowrap><b>NextWave AI 法創黑客松</b></td>
+    <td>學生代表 · 帶領 5 人完成 3 份 15 頁提案</td>
+  </tr>
+  <tr>
+    <td nowrap><sub>2026.11</sub></td>
+    <td nowrap><b>海委會大專生專題研究計畫</b></td>
+    <td>AIS 幽靈船偵測 · 獨立撰寫 20 頁計畫書</td>
+  </tr>
+  <tr>
+    <td nowrap><sub>2025</sub></td>
+    <td nowrap><b>總統盃黑客松</b></td>
+    <td><b>國際組決賽</b> · EBUS 電動巴士 AI 排班</td>
+  </tr>
+  <tr>
+    <td nowrap><sub>2023</sub></td>
+    <td nowrap><b>高中校內科展 · 資訊類</b></td>
+    <td><b>特優</b> · 遷移學習辨識 32 種蝶蛾</td>
   </tr>
 </table>
 
 ## Featured Projects
 
 <p align="center">
+  <a href="https://github.com/tomato0123/fairdrop"><img width="49%" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/repo-fairdrop.svg" alt="FairDrop" /></a>
+  <a href="https://github.com/MickXie/credpass"><img width="49%" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/repo-credpass.svg" alt="CredPass" /></a>
   <a href="https://github.com/MickXie/news-monitor-autofill"><img width="49%" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/repo-news-monitor-autofill.svg" alt="news-monitor-autofill" /></a>
+  <a href="https://github.com/OscarAFK-code/wifi-csi-guardian"><img width="49%" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/repo-wifi-csi-guardian.svg" alt="RuView" /></a>
   <a href="https://github.com/MickXie/ScootGuard"><img width="49%" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/repo-ScootGuard.svg" alt="ScootGuard" /></a>
   <a href="https://github.com/MickXie/2025_WebProgram_Final_Project"><img width="49%" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/repo-2025_WebProgram_Final_Project.svg" alt="Brain Barter" /></a>
   <a href="https://github.com/MickXie/Java_FinalProject"><img width="49%" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/repo-Java_FinalProject.svg" alt="KissLink" /></a>
   <a href="https://github.com/MickXie/RedditAnalyticsApp"><img width="49%" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/repo-RedditAnalyticsApp.svg" alt="Reddit Trending Explorer" /></a>
-  <a href="https://github.com/MickXie/OpenClawLearning"><img width="49%" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/repo-OpenClawLearning.svg" alt="OpenClawLearning" /></a>
 </p>
 
 <details>
@@ -70,7 +97,7 @@
 </details>
 
 <p align="center">
-  與自學練習都在 <a href="https://github.com/MickXie/MyProgram"><b>MyProgram</b></a>：資料結構、演算法、AI、作業系統、計算機網路、Java、C++ Primer……
+  課程作業與自學練習都在 <a href="https://github.com/MickXie/MyProgram"><b>MyProgram</b></a>：資料結構、演算法、AI、作業系統、計算機網路、Java、C++ Primer……
 </p>
 
 ## Tech Stack
