@@ -1,0 +1,62 @@
+name: Update recent activity
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # 每天台灣時間 08:00
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build activity list from public events
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USER: ${{ github.repository_owner }}
+        run: |
+          # 只取公開事件；略過個人頁 repo 自己的更新
+          gh api "users/$USER/events/public?per_page=100" --jq '
+            [ .[]
+              | select(.repo.name != "\(env.USER)/\(env.USER)")
+              | if .type == "PushEvent" then
+                  "📦 推送到 [\(.repo.name)](https://github.com/\(.repo.name))"
+                elif .type == "CreateEvent" and .payload.ref_type == "repository" then
+                  "✨ 建立了 [\(.repo.name)](https://github.com/\(.repo.name))"
+                elif .type == "PullRequestEvent" then
+                  "🔀 \(.payload.action) PR [\(.repo.name)#\(.payload.number)](https://github.com/\(.repo.name)/pull/\(.payload.number))"
+                elif .type == "IssuesEvent" then
+                  "📝 \(.payload.action) issue [\(.repo.name)#\(.payload.issue.number)](https://github.com/\(.repo.name)/issues/\(.payload.issue.number))"
+                elif .type == "ReleaseEvent" then
+                  "🏷️ 發布 [\(.repo.name) \(.payload.release.tag_name)](\(.payload.release.html_url))"
+                elif .type == "WatchEvent" then
+                  "⭐ 收藏了 [\(.repo.name)](https://github.com/\(.repo.name))"
+                else empty end ]
+            | reduce .[] as $x ([]; if index([$x]) then . else . + [$x] end)  # 去重複、保留順序
+            | .[:6] | to_entries | map("\(.key + 1). \(.value)") | .[]' > activity.md || true
+          [ -s activity.md ] || echo "_最近沒有公開活動_" > activity.md
+
+      - name: Replace section in README
+        run: |
+          python3 - <<'PY'
+          import re, pathlib
+          readme = pathlib.Path("README.md")
+          body = pathlib.Path("activity.md").read_text().strip()
+          text = readme.read_text()
+          new = re.sub(r"(<!--RECENT_ACTIVITY:start-->).*?(<!--RECENT_ACTIVITY:end-->)",
+                       lambda m: f"{m.group(1)}\n{body}\n{m.group(2)}", text, flags=re.S)
+          readme.write_text(new)
+          PY
+          rm activity.md
+
+      - name: Commit if changed
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "更新最近動態"
+          git push
