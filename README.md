@@ -96,6 +96,8 @@
 ## ⚡ Recent Activity
 
 <!--RECENT_ACTIVITY:start-->
+1. 📦 推送到 [MickXie/ScootGuard](https://github.com/MickXie/ScootGuard)
+2. 📦 推送到 [MickXie/news-monitor-autofill](https://github.com/MickXie/news-monitor-autofill)
 <!--RECENT_ACTIVITY:end-->
 
 ## 🐍 Contribution Snake
