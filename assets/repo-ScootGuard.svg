@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="155" viewBox="0 0 400 155" role="img">
+<style>
+  text { font-family: 'Segoe UI', Ubuntu, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif; }
+  .title { font-size: 18px; font-weight: 600; fill: #70a5fd; }
+  .label { font-size: 14px; fill: #a9b1d6; }
+  .value { font-size: 14px; font-weight: 700; fill: #a9b1d6; }
+  .muted { font-size: 12px; fill: #565f89; }
+  .fade { opacity: 0; animation: fade .6s ease-in-out forwards; }
+  @keyframes fade { to { opacity: 1; } }
+</style>
+<rect x="0.5" y="0.5" rx="10" width="399" height="154" fill="#1a1b27" stroke="#2a2e42"/>
+
+<text x="25" y="35" class="title" style="font-size:16px">📁 ScootGuard</text><text x="25" y="65" class="label" style="font-size:13px"><tspan x="25" dy="0">會說話的機車防盜與找車系統（ESP32-S3 + oneM2M + LLM</tspan><tspan x="25" dy="19">）— NTOU 物聯網技術與應用期末專題</tspan></text><circle cx="30" cy="132" r="6" fill="#555555"/><text x="42" y="137" class="muted" style="font-size:13px;fill:#a9b1d6">C</text><rect x="69" y="122" rx="9" width="66" height="19" fill="#2a2e42"/><text x="102" y="136" text-anchor="middle" class="muted" style="font-size:11px;fill:#70a5fd">arduino</text><rect x="141" y="122" rx="9" width="52" height="19" fill="#2a2e42"/><text x="167" y="136" text-anchor="middle" class="muted" style="font-size:11px;fill:#70a5fd">esp32</text><rect x="199" y="122" rx="9" width="38" height="19" fill="#2a2e42"/><text x="218" y="136" text-anchor="middle" class="muted" style="font-size:11px;fill:#70a5fd">iot</text>
+</svg>

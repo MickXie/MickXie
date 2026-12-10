@@ -1,18 +1,31 @@
-name: Update recent activity
+name: Update profile
 
 on:
   schedule:
     - cron: "0 0 * * *" # 每天台灣時間 08:00
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/**"]
 
 permissions:
   contents: write
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: false
 
 jobs:
   update:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      - name: Generate SVG cards
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+        run: python3 scripts/gen_cards.py
 
       - name: Build activity list from public events
         env:
@@ -55,8 +68,31 @@ jobs:
 
       - name: Commit if changed
         run: |
-          git diff --quiet && exit 0
+          git add -A
+          git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -am "更新最近動態"
+          git commit -m "更新個人頁卡片與最近動態"
           git push
+
+  snake:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#bf91f3&color_dots=#161b22,#2a2e42,#6e40c9,#8f6be0,#70a5fd
+
+      - name: Publish to output branch
+        run: |
+          cd dist
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -q -m "更新貪食蛇動畫"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
