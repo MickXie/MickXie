@@ -13,7 +13,6 @@
   <img src="https://img.shields.io/badge/NTOU-CSIE%20%E2%80%A2%20Year%203-70a5fd?style=for-the-badge&labelColor=1a1b27" alt="NTOU CSIE Year 3" />
   <img src="https://img.shields.io/badge/IDA%20Lab-Undergrad%20Researcher-bf91f3?style=for-the-badge&labelColor=1a1b27" alt="IDA Lab" />
   <img src="https://img.shields.io/badge/Taipei-Taiwan-38bdae?style=for-the-badge&labelColor=1a1b27" alt="Taipei, Taiwan" />
-  <img src="https://komarev.com/ghpvc/?username=MickXie&label=Profile%20Views&color=e0af68&style=for-the-badge&labelColor=1a1b27" alt="Profile views" />
 </p>
 
 ---
