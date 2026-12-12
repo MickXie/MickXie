@@ -123,6 +123,9 @@
 
 <!--RECENT_ACTIVITY:start-->
 - `2026-12-10` 推送到 [MickXie/web11](https://github.com/MickXie/web11)
+- `2026-12-10` 推送到 [MickXie/RedditAnalyticsApp](https://github.com/MickXie/RedditAnalyticsApp)
+- `2026-12-10` 推送到 [MickXie/2025_WebProgram_Final_Project](https://github.com/MickXie/2025_WebProgram_Final_Project)
+- `2026-12-10` 推送到 [MickXie/HighSchool_Monographic](https://github.com/MickXie/HighSchool_Monographic)
 - `2026-12-01` 推送到 [MickXie/ScootGuard](https://github.com/MickXie/ScootGuard)
 - `2026-11-22` 推送到 [MickXie/news-monitor-autofill](https://github.com/MickXie/news-monitor-autofill)
 <!--RECENT_ACTIVITY:end-->
