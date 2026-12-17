@@ -124,10 +124,10 @@
 <!--RECENT_ACTIVITY:start-->
 - `2026-12-15` 推送到 [OscarAFK-code/wifi-csi-guardian](https://github.com/OscarAFK-code/wifi-csi-guardian)
 - `2026-12-15` 推送到 [MickXie/wifi-csi-guardian](https://github.com/MickXie/wifi-csi-guardian)
+- `2026-12-15` 推送到 [MickXie/ScootGuard](https://github.com/MickXie/ScootGuard)
 - `2026-12-10` 推送到 [MickXie/web11](https://github.com/MickXie/web11)
 - `2026-12-10` 推送到 [MickXie/RedditAnalyticsApp](https://github.com/MickXie/RedditAnalyticsApp)
 - `2026-12-10` 推送到 [MickXie/2025_WebProgram_Final_Project](https://github.com/MickXie/2025_WebProgram_Final_Project)
-- `2026-12-10` 推送到 [MickXie/HighSchool_Monographic](https://github.com/MickXie/HighSchool_Monographic)
 <!--RECENT_ACTIVITY:end-->
 
 <p align="center">
