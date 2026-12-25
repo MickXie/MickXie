@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="155" viewBox="0 0 400 155" role="img">
+<style>
+  text { font-family: 'Segoe UI', Ubuntu, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif; }
+  .title { font-size: 18px; font-weight: 600; fill: #70a5fd; }
+  .label { font-size: 14px; fill: #a9b1d6; }
+  .value { font-size: 14px; font-weight: 700; fill: #a9b1d6; }
+  .muted { font-size: 12px; fill: #565f89; }
+  .fade { opacity: 0; animation: fade .6s ease-in-out forwards; }
+  @keyframes fade { to { opacity: 1; } }
+</style>
+<rect x="0.5" y="0.5" rx="10" width="399" height="154" fill="#1a1b27" stroke="#2a2e42"/>
+
+<text x="25" y="35" class="title" style="font-size:16px">FairDrop</text><text x="25" y="65" class="label" style="font-size:13px"><tspan x="25" dy="0">公平售票與可驗證抽籤：ME ID 一人一籤、押金防放鳥，</tspan><tspan x="25" dy="19">120 人搶 10 張票 0 超賣（BEACON 黑客松參賽作品）</tspan></text><circle cx="30" cy="132" r="6" fill="#3178c6"/><text x="42" y="137" class="muted" style="font-size:13px;fill:#a9b1d6">TypeScript</text><rect x="150" y="122" rx="9" width="81" height="19" fill="#2a2e42"/><text x="190" y="136" text-anchor="middle" class="muted" style="font-size:11px;fill:#70a5fd">hackathon</text><rect x="237" y="122" rx="9" width="45" height="19" fill="#2a2e42"/><text x="259" y="136" text-anchor="middle" class="muted" style="font-size:11px;fill:#70a5fd">web3</text><rect x="288" y="122" rx="9" width="81" height="19" fill="#2a2e42"/><text x="328" y="136" text-anchor="middle" class="muted" style="font-size:11px;fill:#70a5fd">ticketing</text>
+</svg>
