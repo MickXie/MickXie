@@ -1,11 +1,11 @@
 <!-- Header -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0%3A1a1b27%2C50%3A6e40c9%2C100%3A70a5fd&height=220&section=header&text=You-Jun%20%28Mick%29%20Xie&fontSize=60&fontColor=ffffff&fontAlignY=36&desc=Data%20Engineering%20%C3%97%20AI%20Automation%20%C2%B7%20NTOU%20CSIE&descSize=20&descAlignY=58&animation=fadeIn" alt="Mick Xie" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0%3A1a1b27%2C50%3A6e40c9%2C100%3A70a5fd&height=220&section=header&text=You-Jun%20%28Mick%29%20Xie&fontSize=60&fontColor=ffffff&fontAlignY=36&desc=Computer%20Science%2C%20National%20Taiwan%20Ocean%20University&descSize=20&descAlignY=58&animation=fadeIn" alt="Mick Xie" />
 </p>
 
 <p align="center">
   <a href="https://github.com/MickXie">
-    <img src="https://readme-typing-svg.demolab.com/?font=Noto%20Sans%20TC&weight=600&size=24&duration=3200&pause=900&color=70A5FD&center=true&vCenter=true&width=640&lines=%E6%8A%8A%E4%BA%BA%E5%B7%A5%E6%B5%81%E7%A8%8B%E8%AE%8A%E6%88%90%E5%8F%AF%E9%9D%A0%E7%9A%84%E8%B3%87%E6%96%99%E7%AE%A1%E7%B7%9A;%E7%B8%BD%E7%B5%B1%E7%9B%83%E9%BB%91%E5%AE%A2%E6%9D%BE%202025%20%E5%9C%8B%E9%9A%9B%E7%B5%84%E6%B1%BA%E8%B3%BD;AI%20%C3%97%20%E8%B3%87%E6%96%99%E5%B7%A5%E7%A8%8B%20%C3%97%20%E8%87%AA%E5%8B%95%E5%8C%96" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com/?font=Noto%20Sans%20TC&weight=600&size=24&duration=3200&pause=900&color=70A5FD&center=true&vCenter=true&width=640&lines=%E6%96%B0%E8%81%9E%E5%81%B4%E9%8C%84%E5%BD%B1%E7%89%87%E8%87%AA%E5%8B%95%E7%9B%A3%E7%9C%8B%E8%88%87%E5%A1%AB%E8%A1%A8;%E4%BB%A5%20WiFi%20%E8%A8%8A%E8%99%9F%E5%81%B5%E6%B8%AC%E8%B7%8C%E5%80%92%EF%BC%8C%E7%84%A1%E9%9C%80%E9%8F%A1%E9%A0%AD;%E6%A9%9F%E8%BB%8A%E9%98%B2%E7%9B%9C%EF%BC%9A%E7%B4%84%206%20%E7%A7%92%E9%80%81%E9%81%94%E8%BB%8A%E4%B8%BB%E9%80%9A%E7%9F%A5;%E9%9B%B6%E7%9F%A5%E8%AD%98%E8%AD%89%E6%98%8E%E4%BF%A1%E7%94%A8%E5%88%86%E6%95%B8;%E7%B8%BD%E7%B5%B1%E7%9B%83%E9%BB%91%E5%AE%A2%E6%9D%BE%202025%20%E5%9C%8B%E9%9A%9B%E7%B5%84%E6%B1%BA%E8%B3%BD" alt="新聞側錄影片自動監看與填表；以 WiFi 訊號偵測跌倒，無需鏡頭；機車防盜：約 6 秒送達車主通知；零知識證明信用分數；總統盃黑客松 2025 國際組決賽" />
   </a>
 </p>
 
@@ -21,14 +21,13 @@
 
 <img align="right" width="300" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/langs.svg" alt="Languages" />
 
-- 國立臺灣海洋大學 **資訊工程學系三年級** · IDA Lab 專題生
-- 正在找台北的**軟體或資料工程實習**
-- 擅長把人工流程做成**可靠的資料管線**：可重跑、可續跑、失敗隔離、有人工覆核
-- 用 LLM 解決真實問題，但關鍵判斷交給**確定性規則**：新聞監看填表準確率 **97.3%**
-- 做事講求驗證：量化研究跑了 **1,296 次 walk-forward 回測**，並用置換檢定與 PBO 檢查過度擬合
-- 目前投入：**資料工程 · AI 自動化 · WiFi 感測跌倒偵測 · AIS 幽靈船偵測**
-- 歡迎找我聊資料管線、AI 應用與專題合作
-- LinkedIn：[in/you-jun-xie](https://www.linkedin.com/in/you-jun-xie-7507b3455/)
+國立臺灣海洋大學資訊工程學系三年級，IDA Lab 專題生，研究如何從船舶 AIS 資料偵測偽造的船位。
+
+專案涵蓋 ESP32 韌體、資料管線、後端服務、網頁與 Android App。系統設計上，語意理解交給模型，時間、金額與警報等可明確計算的判斷由規則處理；主要專案皆附實測數據與測試條件。
+
+**目前尋找台北的軟體或資料工程實習。** 聯絡方式：[LinkedIn](https://www.linkedin.com/in/you-jun-xie-7507b3455/)
+
+> Third-year Computer Science student at National Taiwan Ocean University and undergraduate researcher at the IDA Lab. My projects cover embedded firmware, data pipelines, back-end services, and web and Android applications, with measured results documented for the main projects. Seeking a software or data engineering internship in Taipei.
 
 <br clear="right" />
 
@@ -38,12 +37,12 @@
   <tr>
     <td nowrap><sub>2026.12</sub></td>
     <td nowrap><b>Meta Earth Hackathon · BEACON</b></td>
-    <td>隊長 · <b>FairDrop</b> 公平售票與可驗證抽籤（79 項自動化測試 0 失敗）；另作 <b>CredPass</b> ZK 信用護照</td>
+    <td>隊長 · <b>FairDrop</b> 公平售票與可驗證抽籤；另做 <b>CredPass</b> 零知識信用護照</td>
   </tr>
   <tr>
     <td nowrap><sub>2026.12</sub></td>
     <td nowrap><b>全國 AI 專題創意競賽 · 資電領域組</b></td>
-    <td><b>決賽</b> · 主要開發者 · <b>RuView</b> 無鏡頭浴室跌倒偵測，含即時警報與家屬儀表板</td>
+    <td><b>決賽</b> · 主要開發者 · <b>RuView</b> 不裝鏡頭的浴室跌倒偵測，含即時警報與家屬儀表板</td>
   </tr>
   <tr>
     <td nowrap><sub>2026.11</sub></td>
@@ -85,18 +84,47 @@
   <a href="https://github.com/MickXie/2025_WebProgram_Final_Project"><img width="49%" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/repo-2025_WebProgram_Final_Project.svg" alt="Brain Barter" /></a>
 </p>
 
-### 我在裡面做了什麼
+### [ScootGuard](https://github.com/MickXie/ScootGuard)：機車防盜與找車系統
+物聯網期末專題，3 人，主要開發者 · ESP32-S3、oneM2M、React、Android · [展示影片](https://youtu.be/LiBQOIdjIKs)
 
-| 作品 | 角色 | 我做的部分 |
-|---|---|---|
-| [**ScootGuard**](https://github.com/MickXie/ScootGuard)<br><sub>物聯網期末專題 · [展示影片](https://youtu.be/LiBQOIdjIKs)</sub> | 3 人，主要開發者 | ESP32-S3 韌體、oneM2M 平台、網頁儀表板、Android App。從觸發警報到 Telegram 收到通知 5.7–6.4 秒；車子沒網路時，由附近手機用藍牙轉送加密狀態；韌體可遠端更新，失敗會自動退回舊版 |
-| [**RuView**](https://github.com/OscarAFK-code/wifi-csi-guardian)<br><sub>全國 AI 專題創意競賽決賽</sub> | 主要開發者 | 即時偵測的品質檢查（訊號太差就回報「無法判定」）、事件紀錄、AI 作息報告、家屬儀表板，以及儀表板的資安防護。模型定案後才錄的 12 次模擬跌倒，偵測到 7 次 |
-| [**FairDrop**](https://github.com/tomato0123/fairdrop)<br><sub>BEACON 黑客松</sub> | 隊長 | 公平售票：一人限購一次，抽籤結果誰都能自己重算。模擬 120 人搶 10 張票，沒有超賣 |
-| [**CredPass**](https://github.com/MickXie/credpass)<br><sub>BEACON 黑客松</sub> | 主要開發者 | 零知識證明電路、智慧合約和前後端，隊友負責部署到 ME 測試網。320 次竄改紀錄的測試全部被擋下 |
-| [**新聞監看自動填表**](https://github.com/MickXie/news-monitor-autofill)<br><sub>三立新聞台命題，入圍複選</sub> | 個人 | 看四台新聞側錄影片，自動填好 Excel 監看表，新聞開始時間 97.3% 正確。可以整套在自己電腦上跑，影片不外流 |
-| [**UniDays**](https://github.com/tky-kevin/UniDays)<br><sub>畢業檢核與修課規劃 · [線上版](https://unidays-4ves.onrender.com/)，第一次開要等一下</sub> | 5 人，前端介面 | UI/UX 規格、設計系統、學生端版面、規則編輯器、管理後台，以及這些元件的自動化測試 |
-| [**KissLink**](https://github.com/tky-kevin/KissLink)<br><sub>Android 傳檔 · [下載 APK](https://github.com/tky-kevin/KissLink/releases/latest)</sub> | 3 人，第一版原型 | 寫出 NFC 碰一下、Wi-Fi Direct 傳檔的第一版，修好 Android 13 以上連不上和 QR Code 掃描的問題 |
-| [**Brain Barter**](https://github.com/MickXie/2025_WebProgram_Final_Project)<br><sub>網頁程式設計期末專題</sub> | 2 人 | 用自己會的技能換別人教你想學的，React 加 Express |
+- **兩段式震動判斷**：忽略 0.5 秒以下的碰撞，持續搖晃 3 秒才觸發語音警告與通知。從觸發到 Telegram 送達為 5.7–6.4 秒（室內測試 5 次）。
+- **離線轉送**：車輛沒有網路時，由附近手機經藍牙轉送狀態。內容以 AES-128-GCM 加密並防止重放，轉送者無法讀取；測試 33 次全部送達。
+- **可回復的遠端更新**：下載時驗證 SHA-256，新版韌體開機後 120 秒內未連上平台即自動退回舊版。
+
+### [RuView](https://github.com/OscarAFK-code/wifi-csi-guardian)：無鏡頭浴室跌倒偵測
+2026 全國 AI 專題創意競賽決賽，主要開發者 · Python、ESP32-S3、隨機森林
+
+- **兩段式偵測**：兩片 ESP32-S3 擷取 WiFi 通道狀態資訊（CSI），先篩出可疑動作，再由隨機森林分析其後 7.5 秒的訊號。
+- **觀察品質檢查**：訊號品質不足時回報「無法判定」，不輸出不可靠的結果。
+- **獨立測試**：模型定案後才錄製測試資料。12 次模擬跌倒偵測到 7 次，F1 為 0.67（規則式方法為 0.25），平常動作時段每小時誤報 5.7 次；補充實驗中，正常使用浴室 44 分鐘無誤報。目前僅在一間浴室測試。
+
+### [CredPass](https://github.com/MickXie/credpass)：零知識信用護照
+Meta Earth Hackathon，主要開發者 · Circom、Solidity、TypeScript
+
+- **保護隱私**：以 Groth16 證明信用分數達到門檻，不揭露分數本身。證明在使用者的瀏覽器中產生，桌機中位數約 0.7 秒。
+- **防止隱匿負面紀錄**：電路要求以全部紀錄重算鏈上累加器，缺漏、調換順序或修改欄位皆無法產生有效證明。16 類竄改共 320 次測試全部被拒。
+- **完整流程驗證**：在 ME 測試網完成 39 個端對端步驟；75 項合約測試通過，核心合約行覆蓋率 100%。
+
+### [新聞監看自動填表](https://github.com/MickXie/news-monitor-autofill)：四台新聞側錄影片轉 Excel 監看表
+三立新聞台命題，個人參賽，初選 93/100 入圍複選 · Python、OCR、本機或雲端 LLM
+
+- **減少人工作業**：將逐分鐘手動登錄改為每小時影片約 10 分鐘的抽查。新聞開始時間經截圖核對，112 格中 109 格正確（97.3%）；標題人工抽查約九成正確。
+- **結果可重現**：相同輸入執行兩次，輸出差異 0 格；中斷後續跑的結果與一次完成相同。
+- **可離線執行**：可使用本機模型，影片與文字不離開電腦；模型失效時改用規則處理，流程不中斷。
+
+### [FairDrop](https://github.com/tomato0123/fairdrop)：公平售票與可驗證抽籤
+Meta Earth Hackathon，隊長 · TypeScript、Next.js、PostgreSQL
+
+- **可驗證抽籤**：採用 Commit-Reveal 與 drand 公開亂數，任何人皆可下載公開資料重新計算結果。
+- **避免超賣**：由後端以原子操作扣除庫存；模擬 120 人同時購買 10 張票，無超賣情形。
+
+### 團隊專案
+
+| 專案 | 負責內容 |
+|---|---|
+| [**UniDays**](https://github.com/tky-kevin/UniDays)<br><sub>畢業檢核與修課規劃，5 人 · [線上版](https://unidays-4ves.onrender.com/)</sub> | 前端：介面規格、設計系統、規則編輯器、管理後台，以及這些元件的測試。React、TypeScript |
+| [**KissLink**](https://github.com/tky-kevin/KissLink)<br><sub>Android 近距離傳檔，3 人 · [下載 APK](https://github.com/tky-kevin/KissLink/releases/latest)</sub> | 開發最初版本：NFC 配對、Wi-Fi Direct 傳檔與 QR Code 連線，並修正 Android 13 以上的連線問題 |
+| [**Brain Barter**](https://github.com/MickXie/2025_WebProgram_Final_Project)<br><sub>技能交換學習平台，2 人</sub> | 前後端開發，完成 68 次提交中的 41 次。React、Express、SQLite，25 個以上的 API 端點 |
 
 <details>
 <summary><b>更多作品（未公開原始碼）</b></summary>

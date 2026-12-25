@@ -18,14 +18,14 @@ OUT = pathlib.Path(__file__).resolve().parent.parent / "assets"
 # 精選作品：自己的 repo 寫名稱；隊友帳號下、我共同主導的作品寫 owner/name
 FEATURED = ["ScootGuard", "OscarAFK-code/wifi-csi-guardian", "tomato0123/fairdrop", "credpass",
             "news-monitor-autofill", "tky-kevin/UniDays", "tky-kevin/KissLink", "2025_WebProgram_Final_Project"]
-DISPLAY = {"2025_WebProgram_Final_Project": "Brain Barter", "tky-kevin/KissLink": "KissLink · 碰一下傳檔案",
+DISPLAY = {"2025_WebProgram_Final_Project": "Brain Barter", "tky-kevin/KissLink": "KissLink · 近距離傳檔",
            "tomato0123/fairdrop": "FairDrop", "credpass": "CredPass",
            "ScootGuard": "ScootGuard · 機車防盜", "tky-kevin/UniDays": "UniDays · 畢業學分檢核",
            "OscarAFK-code/wifi-csi-guardian": "RuView · WiFi 跌倒偵測"}
 # 卡片上的說明與標籤；沒列在這裡的，用 repo 自己的說明
 TEXT_FOR = {
     "ScootGuard": {
-        "description": "有人一直搖車就出聲警告，約 6 秒通知車主。韌體、oneM2M 平台、網頁和 Android App 都有做",
+        "description": "偵測搖晃並發出語音警告，約 6 秒通知車主；含韌體、oneM2M 平台、網頁與 Android App",
         "topics": ["esp32", "iot", "onem2m"]},
     "tomato0123/fairdrop": {
         "description": "公平售票與可驗證抽籤：ME ID 一人一籤、押金防放鳥，120 人搶 10 張票 0 超賣（BEACON 黑客松參賽作品）",
@@ -34,10 +34,10 @@ TEXT_FOR = {
         "description": "無鏡頭的浴室守護者：ESP32-S3 擷取 WiFi CSI，兩段式隨機森林偵測長者跌倒（全國 AI 專題創意競賽決賽）",
         "topics": ["esp32", "wifi-csi", "machine-learning"]},
     "tky-kevin/UniDays": {
-        "description": "匯入修課紀錄，就知道離畢業還差哪些學分，也能排未來的課。5 人團隊，我負責介面和規則編輯器",
+        "description": "畢業學分檢核與修課規劃平台。5 人團隊，負責前端介面與規則編輯器",
         "topics": ["react", "postgresql", "vitest"]},
     "tky-kevin/KissLink": {
-        "description": "兩支 Android 手機碰一下就能互傳檔案，不用網路也不用帳號。3 人專題，我寫了第一版原型",
+        "description": "Android 近距離傳檔，無需網路與帳號。3 人專題，開發最初版本",
         "topics": ["nfc", "ble", "wifi-direct"]},
 }
 SKIP_LANGS = {"Makefile", "CMake", "Batchfile", "Dockerfile", "Shell", "PowerShell", "ShaderLab", "HLSL"}
