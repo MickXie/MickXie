@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/MickXie">
-    <img src="https://readme-typing-svg.demolab.com/?font=Noto%20Sans%20TC&weight=600&size=24&duration=3200&pause=900&color=70A5FD&center=true&vCenter=true&width=640&lines=%E5%97%A8%EF%BC%8C%E6%88%91%E6%98%AF%E8%AC%9D%E4%BE%91%E5%9D%87%20%F0%9F%91%8B;%E6%8A%8A%E4%BA%BA%E5%B7%A5%E6%B5%81%E7%A8%8B%E8%AE%8A%E6%88%90%E5%8F%AF%E9%9D%A0%E7%9A%84%E8%B3%87%E6%96%99%E7%AE%A1%E7%B7%9A;%E7%B8%BD%E7%B5%B1%E7%9B%83%E9%BB%91%E5%AE%A2%E6%9D%BE%202025%20%E5%9C%8B%E9%9A%9B%E7%B5%84%E6%B1%BA%E8%B3%BD;AI%20%C3%97%20%E8%B3%87%E6%96%99%E5%B7%A5%E7%A8%8B%20%C3%97%20%E8%87%AA%E5%8B%95%E5%8C%96" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com/?font=Noto%20Sans%20TC&weight=600&size=24&duration=3200&pause=900&color=70A5FD&center=true&vCenter=true&width=640&lines=%E6%8A%8A%E4%BA%BA%E5%B7%A5%E6%B5%81%E7%A8%8B%E8%AE%8A%E6%88%90%E5%8F%AF%E9%9D%A0%E7%9A%84%E8%B3%87%E6%96%99%E7%AE%A1%E7%B7%9A;%E7%B8%BD%E7%B5%B1%E7%9B%83%E9%BB%91%E5%AE%A2%E6%9D%BE%202025%20%E5%9C%8B%E9%9A%9B%E7%B5%84%E6%B1%BA%E8%B3%BD;AI%20%C3%97%20%E8%B3%87%E6%96%99%E5%B7%A5%E7%A8%8B%20%C3%97%20%E8%87%AA%E5%8B%95%E5%8C%96" alt="Typing intro" />
   </a>
 </p>
 
