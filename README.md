@@ -4,12 +4,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/MickXie">
-    <img src="https://readme-typing-svg.demolab.com/?font=Noto%20Sans%20TC&weight=600&size=24&duration=3200&pause=900&color=70A5FD&center=true&vCenter=true&width=640&lines=%E6%96%B0%E8%81%9E%E5%81%B4%E9%8C%84%E5%BD%B1%E7%89%87%E8%87%AA%E5%8B%95%E7%9B%A3%E7%9C%8B%E8%88%87%E5%A1%AB%E8%A1%A8;%E4%BB%A5%20WiFi%20%E8%A8%8A%E8%99%9F%E5%81%B5%E6%B8%AC%E8%B7%8C%E5%80%92%EF%BC%8C%E7%84%A1%E9%9C%80%E9%8F%A1%E9%A0%AD;%E6%A9%9F%E8%BB%8A%E9%98%B2%E7%9B%9C%EF%BC%9A%E7%B4%84%206%20%E7%A7%92%E9%80%81%E9%81%94%E8%BB%8A%E4%B8%BB%E9%80%9A%E7%9F%A5;%E9%9B%B6%E7%9F%A5%E8%AD%98%E8%AD%89%E6%98%8E%E4%BF%A1%E7%94%A8%E5%88%86%E6%95%B8;%E7%B8%BD%E7%B5%B1%E7%9B%83%E9%BB%91%E5%AE%A2%E6%9D%BE%202025%20%E5%9C%8B%E9%9A%9B%E7%B5%84%E6%B1%BA%E8%B3%BD" alt="新聞側錄影片自動監看與填表；以 WiFi 訊號偵測跌倒，無需鏡頭；機車防盜：約 6 秒送達車主通知；零知識證明信用分數；總統盃黑客松 2025 國際組決賽" />
-  </a>
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/NTOU-CSIE%20%E2%80%A2%20Year%203-70a5fd?style=for-the-badge&labelColor=1a1b27" alt="NTOU CSIE Year 3" />
   <img src="https://img.shields.io/badge/IDA%20Lab-Undergrad%20Researcher-bf91f3?style=for-the-badge&labelColor=1a1b27" alt="IDA Lab" />
   <img src="https://img.shields.io/badge/Taipei-Taiwan-38bdae?style=for-the-badge&labelColor=1a1b27" alt="Taipei, Taiwan" />
