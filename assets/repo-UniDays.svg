@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="155" viewBox="0 0 400 155" role="img">
+<style>
+  text { font-family: 'Segoe UI', Ubuntu, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif; }
+  .title { font-size: 18px; font-weight: 600; fill: #70a5fd; }
+  .label { font-size: 14px; fill: #a9b1d6; }
+  .value { font-size: 14px; font-weight: 700; fill: #a9b1d6; }
+  .muted { font-size: 12px; fill: #565f89; }
+  .fade { opacity: 0; animation: fade .6s ease-in-out forwards; }
+  @keyframes fade { to { opacity: 1; } }
+</style>
+<rect x="0.5" y="0.5" rx="10" width="399" height="154" fill="#1a1b27" stroke="#2a2e42"/>
+
+<text x="25" y="35" class="title" style="font-size:16px">UniDays · 畢業學分檢核</text><text x="25" y="65" class="label" style="font-size:13px"><tspan x="25" dy="0">匯入修課紀錄，就知道離畢業還差哪些學分，也能排未來的</tspan><tspan x="25" dy="19">課。5 人團隊，我負責介面和規則編輯器</tspan></text><circle cx="30" cy="132" r="6" fill="#3178c6"/><text x="42" y="137" class="muted" style="font-size:13px;fill:#a9b1d6">TypeScript</text><rect x="150" y="122" rx="9" width="52" height="19" fill="#2a2e42"/><text x="176" y="136" text-anchor="middle" class="muted" style="font-size:11px;fill:#70a5fd">react</text><rect x="208" y="122" rx="9" width="88" height="19" fill="#2a2e42"/><text x="252" y="136" text-anchor="middle" class="muted" style="font-size:11px;fill:#70a5fd">postgresql</text><rect x="302" y="122" rx="9" width="59" height="19" fill="#2a2e42"/><text x="332" y="136" text-anchor="middle" class="muted" style="font-size:11px;fill:#70a5fd">vitest</text>
+</svg>

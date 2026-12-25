@@ -75,15 +75,28 @@
 ## Featured Projects
 
 <p align="center">
+  <a href="https://github.com/MickXie/ScootGuard"><img width="49%" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/repo-ScootGuard.svg" alt="ScootGuard" /></a>
+  <a href="https://github.com/OscarAFK-code/wifi-csi-guardian"><img width="49%" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/repo-wifi-csi-guardian.svg" alt="RuView" /></a>
   <a href="https://github.com/tomato0123/fairdrop"><img width="49%" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/repo-fairdrop.svg" alt="FairDrop" /></a>
   <a href="https://github.com/MickXie/credpass"><img width="49%" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/repo-credpass.svg" alt="CredPass" /></a>
   <a href="https://github.com/MickXie/news-monitor-autofill"><img width="49%" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/repo-news-monitor-autofill.svg" alt="news-monitor-autofill" /></a>
-  <a href="https://github.com/OscarAFK-code/wifi-csi-guardian"><img width="49%" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/repo-wifi-csi-guardian.svg" alt="RuView" /></a>
-  <a href="https://github.com/MickXie/ScootGuard"><img width="49%" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/repo-ScootGuard.svg" alt="ScootGuard" /></a>
+  <a href="https://github.com/tky-kevin/UniDays"><img width="49%" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/repo-UniDays.svg" alt="UniDays" /></a>
+  <a href="https://github.com/tky-kevin/KissLink"><img width="49%" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/repo-KissLink.svg" alt="KissLink" /></a>
   <a href="https://github.com/MickXie/2025_WebProgram_Final_Project"><img width="49%" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/repo-2025_WebProgram_Final_Project.svg" alt="Brain Barter" /></a>
-  <a href="https://github.com/MickXie/Java_FinalProject"><img width="49%" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/repo-Java_FinalProject.svg" alt="KissLink" /></a>
-  <a href="https://github.com/MickXie/RedditAnalyticsApp"><img width="49%" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/repo-RedditAnalyticsApp.svg" alt="Reddit Trending Explorer" /></a>
 </p>
+
+### 我在裡面做了什麼
+
+| 作品 | 角色 | 我做的部分 |
+|---|---|---|
+| [**ScootGuard**](https://github.com/MickXie/ScootGuard)<br><sub>物聯網期末專題 · [展示影片](https://youtu.be/LiBQOIdjIKs)</sub> | 3 人，主要開發者 | ESP32-S3 韌體、oneM2M 平台、網頁儀表板、Android App。從觸發警報到 Telegram 收到通知 5.7–6.4 秒；車子沒網路時，由附近手機用藍牙轉送加密狀態；韌體可遠端更新，失敗會自動退回舊版 |
+| [**RuView**](https://github.com/OscarAFK-code/wifi-csi-guardian)<br><sub>全國 AI 專題創意競賽決賽</sub> | 主要開發者 | 即時偵測的品質檢查（訊號太差就回報「無法判定」）、事件紀錄、AI 作息報告、家屬儀表板，以及儀表板的資安防護。模型定案後才錄的 12 次模擬跌倒，偵測到 7 次 |
+| [**FairDrop**](https://github.com/tomato0123/fairdrop)<br><sub>BEACON 黑客松</sub> | 隊長 | 公平售票：一人限購一次，抽籤結果誰都能自己重算。模擬 120 人搶 10 張票，沒有超賣 |
+| [**CredPass**](https://github.com/MickXie/credpass)<br><sub>BEACON 黑客松</sub> | 主要開發者 | 零知識證明電路、智慧合約和前後端，隊友負責部署到 ME 測試網。320 次竄改紀錄的測試全部被擋下 |
+| [**新聞監看自動填表**](https://github.com/MickXie/news-monitor-autofill)<br><sub>三立新聞台命題，入圍複選</sub> | 個人 | 看四台新聞側錄影片，自動填好 Excel 監看表，新聞開始時間 97.3% 正確。可以整套在自己電腦上跑，影片不外流 |
+| [**UniDays**](https://github.com/tky-kevin/UniDays)<br><sub>畢業檢核與修課規劃 · [線上版](https://unidays-4ves.onrender.com/)，第一次開要等一下</sub> | 5 人，前端介面 | UI/UX 規格、設計系統、學生端版面、規則編輯器、管理後台，以及這些元件的自動化測試 |
+| [**KissLink**](https://github.com/tky-kevin/KissLink)<br><sub>Android 傳檔 · [下載 APK](https://github.com/tky-kevin/KissLink/releases/latest)</sub> | 3 人，第一版原型 | 寫出 NFC 碰一下、Wi-Fi Direct 傳檔的第一版，修好 Android 13 以上連不上和 QR Code 掃描的問題 |
+| [**Brain Barter**](https://github.com/MickXie/2025_WebProgram_Final_Project)<br><sub>網頁程式設計期末專題</sub> | 2 人 | 用自己會的技能換別人教你想學的，React 加 Express |
 
 <details>
 <summary><b>更多作品（未公開原始碼）</b></summary>
@@ -99,6 +112,7 @@
 </details>
 
 <p align="center">
+  其他：<a href="https://github.com/MickXie/RedditAnalyticsApp">Reddit 熱門關鍵詞分析（C#）</a> · <a href="https://github.com/Nebula-City/Overcook">Unity 廚房遊戲練習</a> · <a href="https://github.com/MickXie/OpenClawLearning">架設個人 AI 助理的紀錄</a><br/>
   課程作業與自學練習都在 <a href="https://github.com/MickXie/MyProgram"><b>MyProgram</b></a>：資料結構、演算法、AI、作業系統、計算機網路、Java、C++ Primer……
 </p>
 
