@@ -41,7 +41,7 @@
   <tr>
     <td nowrap><sub>2026.12</sub></td>
     <td nowrap><b>全國 AI 專題創意競賽 · 資電領域組</b></td>
-    <td>主要開發者 · <b>RuView</b> 無鏡頭浴室跌倒偵測，撰寫作品說明書</td>
+    <td><b>決賽</b> · 主要開發者 · <b>RuView</b> 無鏡頭浴室跌倒偵測，含即時警報與家屬儀表板</td>
   </tr>
   <tr>
     <td nowrap><sub>2026.11</sub></td>
@@ -92,7 +92,7 @@
 | **EBUS 電動巴士 AI 排班** | 為客運業者打造的 AI 排班系統，清洗 6 個月班次資料、資料層遷移至多租戶 PostgreSQL；總統盃黑客松國際組決賽 | Next.js · Supabase · Vercel |
 | **個人資料自動化平台** | 以 Notion 為中樞，每天把 8 類校務資料同步進 7 個資料庫，LLM 晨報核對事實後推播到 LINE | GitHub Actions · Cloudflare Workers · LINE API |
 | **網格交易與量化研究系統** | 約 1 萬行的現貨網格交易系統，11 層風控、訂單對帳；17 折 walk-forward、1,296 次回測 | TypeScript · OKX API |
-| **Unity 遊戲系統實作** | 11 個 Unity 6 系統：平台物理、Animator 狀態機、巡邏→追擊→攻擊敵人 AI、50 隻 Boids 群聚、3D FPS | C# · Unity |
+| **Unity 遊戲系統實作** | 12 份 Unity 6 課程實作：平台物理、Animator 狀態機、A* 尋路、50 隻 Boids 群聚、3D FPS、NavMesh 敵人 AI（巡邏→追擊→攻擊）、背包與任務系統 | C# · Unity |
 
 </details>
 

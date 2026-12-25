@@ -27,8 +27,8 @@ FALLBACK = {
         "description": "公平售票與可驗證抽籤：ME ID 一人一籤、押金防放鳥，120 人搶 10 張票 0 超賣（BEACON 黑客松參賽作品）",
         "topics": ["hackathon", "web3", "ticketing"]},
     "OscarAFK-code/wifi-csi-guardian": {
-        "description": "無鏡頭的浴室守護者：ESP32-S3 擷取 WiFi CSI，1D-CNN 偵測長者跌倒（全國 AI 專題創意競賽）",
-        "topics": ["esp32", "wifi-csi", "deep-learning"]},
+        "description": "無鏡頭的浴室守護者：ESP32-S3 擷取 WiFi CSI，兩段式隨機森林偵測長者跌倒（全國 AI 專題創意競賽決賽）",
+        "topics": ["esp32", "wifi-csi", "machine-learning"]},
 }
 SKIP_LANGS = {"Makefile", "CMake", "Batchfile", "Dockerfile", "Shell", "PowerShell", "ShaderLab", "HLSL"}
 
