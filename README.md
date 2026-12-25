@@ -22,11 +22,13 @@
 <img align="right" width="300" src="https://raw.githubusercontent.com/MickXie/MickXie/main/assets/langs.svg" alt="Languages" />
 
 - 國立臺灣海洋大學 **資訊工程學系三年級** · IDA Lab 專題生
+- 正在找台北的**軟體或資料工程實習**
 - 擅長把人工流程做成**可靠的資料管線**：可重跑、可續跑、失敗隔離、有人工覆核
 - 用 LLM 解決真實問題，但關鍵判斷交給**確定性規則**：新聞監看填表準確率 **97.3%**
 - 做事講求驗證：量化研究跑了 **1,296 次 walk-forward 回測**，並用置換檢定與 PBO 檢查過度擬合
 - 目前投入：**資料工程 · AI 自動化 · WiFi 感測跌倒偵測 · AIS 幽靈船偵測**
 - 歡迎找我聊資料管線、AI 應用與專題合作
+- LinkedIn：[in/you-jun-xie](https://www.linkedin.com/in/you-jun-xie-7507b3455/)
 
 <br clear="right" />
 
