@@ -160,11 +160,12 @@ Meta Earth Hackathon，隊長 · TypeScript、Next.js、PostgreSQL
 ## Recent Activity
 
 <!--RECENT_ACTIVITY:start-->
-- `2026-12-30` 推送到 [MickXie/relaymates](https://github.com/MickXie/relaymates)
 - `2026-12-29` 收藏了 [simplybychris/handoff-skill](https://github.com/simplybychris/handoff-skill)
-- `2026-12-29` 收藏了 [MickXie/relaymates](https://github.com/MickXie/relaymates)
 - `2026-12-29` 收藏了 [tky-kevin/KissLink](https://github.com/tky-kevin/KissLink)
 - `2026-12-25` 推送到 [MickXie/ScootGuard](https://github.com/MickXie/ScootGuard)
+- `2026-12-19` 推送到 [JiaJunYJJ/wifi-csi-guardian](https://github.com/JiaJunYJJ/wifi-csi-guardian)
+- `2026-12-15` 推送到 [MickXie/wifi-csi-guardian](https://github.com/MickXie/wifi-csi-guardian)
+- `2026-12-10` 推送到 [MickXie/web11](https://github.com/MickXie/web11)
 <!--RECENT_ACTIVITY:end-->
 
 <p align="center">
